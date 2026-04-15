@@ -5,12 +5,14 @@ using System.Linq;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Threading;
+using BruTile.Predefined;
+using BruTile.Web;
 using Mapsui;
 using Mapsui.Layers;
 using Mapsui.Nts;
 using Mapsui.Projections;
 using Mapsui.Styles;
-using Mapsui.Tiling;
+using Mapsui.Tiling.Layers;
 using Mapsui.UI;
 using NetTopologySuite.Geometries;
 using RommelTracker.Models;
@@ -19,7 +21,7 @@ using Brush = Mapsui.Styles.Brush;
 using Color = Mapsui.Styles.Color;
 using Pen = Mapsui.Styles.Pen;
 using Point = NetTopologySuite.Geometries.Point;
-
+using DotNetEnv;
 namespace RommelTracker;
 
 public partial class MainWindow : Window
@@ -47,6 +49,10 @@ public partial class MainWindow : Window
 
     private void OnLoaded(object sender, RoutedEventArgs e)
     {
+        // Send Mapsui's logs to the debug pane instead of painting them on the map
+        Mapsui.Logging.Logger.LogDelegate = (level, message, ex) =>
+            System.Diagnostics.Debug.WriteLine($"[Mapsui {level}] {message}");
+
         // Load data
         var dataDir = Path.Combine(AppContext.BaseDirectory, "Data");
         _data.Load(dataDir);
@@ -56,7 +62,7 @@ public partial class MainWindow : Window
 
         // Build map
         var map = new Map();
-        map.Layers.Add(OpenStreetMap.CreateTileLayer());
+        map.Layers.Add(CreateMapTilerLayer());
 
         // Battle polygons sit just above the basemap so commander layers stay readable
         _battleLayer = BuildBattleLayer();
@@ -271,6 +277,37 @@ public partial class MainWindow : Window
     private static Color WithAlpha(Color c, int alpha) =>
         new Color(c.R, c.G, c.B, alpha);
 
+    /// <summary>
+    /// MapTiler tile source with a proper User-Agent. The "backdrop" style is
+    /// muted on purpose so the commander trails and battle polygons stand out.
+    /// Try "topo-v2" for terrain/elevation, "satellite" for imagery, or
+    /// "basic-v2" for an OSM-like look.
+    /// </summary>
+    private static TileLayer CreateMapTilerLayer()
+    {
+        // Load .env from the application's working directory (next to the executable).
+        // TraversePath lets it also walk up the directory tree, useful in dev where
+        // bin/Debug/net8.0-windows is several levels below the project root.
+        Env.TraversePath().Load();
+
+        var apiKey = Environment.GetEnvironmentVariable("MAPTILER_API_KEY")
+                     ?? throw new InvalidOperationException(
+                         "MAPTILER_API_KEY not found. Add it to a .env file in the project root.");
+
+        const string style = "backdrop";
+        var url = $"https://api.maptiler.com/maps/{style}/{{z}}/{{x}}/{{y}}.png?key={apiKey}";
+
+        var tileSource = new HttpTileSource(
+            new GlobalSphericalMercator(0, 20),
+            url,
+            name: $"MapTiler {style}",
+            configureHttpRequestMessage: request =>
+            {
+                request.Headers.UserAgent.ParseAdd("RommelTracker/1.0 (hobby project)");
+            });
+
+        return new TileLayer(tileSource) { Name = "Basemap" };
+    }
     // -------- Slider / update loop --------
 
     private void TimeSlider_ValueChanged(object sender,

@@ -7,16 +7,35 @@ where each commander was, the trail behind them, and which battles were
 raging at that moment.
 
 Built in C# / .NET 8 with [Mapsui 5](https://mapsui.com) and OpenStreetMap
-tiles. Runs on Windows.
+tiles via MapTiler. Runs on Windows.
 
 ## Getting started
 
-1. Open `RommelTracker.sln` in Rider (or Visual Studio)
-2. Restore NuGet packages — Rider will prompt automatically
-3. Run — the target is `net8.0-windows`, WPF
+1. **Get a free MapTiler API key** at [maptiler.com/cloud](https://www.maptiler.com/cloud/) — the free tier includes 100k tile requests per month, plenty for development.
+2. **Create a `.env` file** in the project folder (next to `RommelTracker.csproj`) with:
+   ```
+   MAPTILER_API_KEY=your_key_here
+   ```
+3. Open `RommelTracker.sln` in Rider (or Visual Studio)
+4. Restore NuGet packages — Rider will prompt automatically
+5. Run — the target is `net8.0-windows`, WPF
 
-The first build pulls `Mapsui.Wpf 5.0.2` and `Mapsui.Nts 5.0.2`. Everything
-else comes from the .NET 8 base.
+The first build pulls `Mapsui.Wpf 5.0.2`, `Mapsui.Nts 5.0.2`, and `DotNetEnv`. Everything else comes from the .NET 8 base.
+
+### About the basemap
+
+This app uses [MapTiler](https://www.maptiler.com/) for basemap tiles rather than OpenStreetMap directly. OSM's tile server has strict usage policies and aggressively rate-limits unidentified clients — early versions of this app saw frequent 503 errors with `OpenStreetMap.CreateTileLayer()`. MapTiler's free tier solves that, gives you several styles to choose from, and uses OSM data anyway under the hood.
+
+The tile style is set in `MainWindow.CreateMapTilerLayer()`. The default is `backdrop`, which is intentionally muted so the commander trails and battle polygons stand out. Other options worth trying by changing the `style` constant:
+
+- `topo-v2` — terrain-shaded with elevation contours, good for showing the desert geography
+- `satellite` — actual satellite imagery; striking but anachronistic
+- `basic-v2` — clean OSM-like styling
+- `landscape` — terrain-focused with a softer palette
+
+### Keeping your key out of source control
+
+The `.env` file should never be committed. The project's `.gitignore` excludes it, and `Env.TraversePath().Load()` in `CreateMapTilerLayer` reads the file at startup. If the key is missing, the app throws an `InvalidOperationException` with a clear message rather than silently failing with a 401 from MapTiler an hour later.
 
 ## What you'll see
 
@@ -226,9 +245,4 @@ The natural extensions, roughly in order of impact-per-effort:
 
 ## License & credits
 
-Personal hobby project. Map tiles from
-[OpenStreetMap](https://www.openstreetmap.org/copyright) (© OpenStreetMap
-contributors, ODbL). Mapping powered by [Mapsui](https://mapsui.com).
-Historical positions and context drawn from the published memoirs and
-secondary sources noted above — no primary archival research has gone into
-this dataset.
+Personal hobby project. Basemap tiles served by [MapTiler](https://www.maptiler.com/), with underlying data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL). Mapping powered by [Mapsui](https://mapsui.com). Environment variable loading via [DotNetEnv](https://github.com/tonerdo/dotnet-env). Historical positions and context drawn from the published memoirs and secondary sources noted above — no primary archival research has gone into this dataset.
