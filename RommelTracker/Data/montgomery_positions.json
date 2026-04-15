@@ -1,0 +1,398 @@
+[
+  {
+    "Date": "1942-08-13",
+    "Latitude": 30.8333,
+    "Longitude": 28.9500,
+    "LocationName": "Eighth Army HQ, El Alamein",
+    "Context": "Takes command of Eighth Army, replacing Auchinleck",
+    "Source": "Montgomery, Memoirs",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-08-15",
+    "Latitude": 30.8333,
+    "Longitude": 28.9500,
+    "LocationName": "Eighth Army HQ",
+    "Context": "Issues 'no withdrawal' order, burns contingency plans for retreat",
+    "Source": "Hamilton, Monty",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-08-19",
+    "Latitude": 31.2000,
+    "Longitude": 29.9187,
+    "LocationName": "Burg el Arab",
+    "Context": "Establishes tactical HQ at Burg el Arab on the coast",
+    "Source": "Hamilton, Monty",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-08-29",
+    "Latitude": 30.2167,
+    "Longitude": 28.9500,
+    "LocationName": "Alam el Halfa ridge",
+    "Context": "Final inspection of Alam Halfa positions on eve of Rommel's attack",
+    "Source": "Hamilton, Monty",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-08-31",
+    "Latitude": 30.2167,
+    "Longitude": 28.9500,
+    "LocationName": "Alam el Halfa",
+    "Context": "Defeats Rommel's last offensive — defining victory",
+    "Source": "Montgomery, Memoirs",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-09-07",
+    "Latitude": 30.2167,
+    "Longitude": 28.9500,
+    "LocationName": "Alam el Halfa",
+    "Context": "Halts pursuit, refuses to commit armor to a counter-stroke",
+    "Source": "Hamilton, Monty",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-09-20",
+    "Latitude": 31.2000,
+    "Longitude": 29.9187,
+    "LocationName": "Burg el Arab HQ",
+    "Context": "Begins systematic training and re-equipping for Lightfoot offensive",
+    "Source": "Hamilton, Monty",
+    "Confidence": "medium"
+  },
+  {
+    "Date": "1942-10-19",
+    "Latitude": 31.2000,
+    "Longitude": 29.9187,
+    "LocationName": "Burg el Arab HQ",
+    "Context": "Final addresses to commanders before Operation Lightfoot",
+    "Source": "Montgomery, Memoirs",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-10-23",
+    "Latitude": 30.8333,
+    "Longitude": 28.9500,
+    "LocationName": "El Alamein",
+    "Context": "Launches Second Battle of El Alamein with massive artillery barrage",
+    "Source": "Montgomery, Memoirs",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-10-26",
+    "Latitude": 30.8500,
+    "Longitude": 28.9500,
+    "LocationName": "Kidney Ridge",
+    "Context": "'Crumbling' attacks grind forward against fierce resistance",
+    "Source": "Montgomery, Memoirs",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-10-30",
+    "Latitude": 30.9000,
+    "Longitude": 28.9000,
+    "LocationName": "El Alamein northern sector",
+    "Context": "Regroups for Operation Supercharge after week of attritional fighting",
+    "Source": "Montgomery, Memoirs",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-11-02",
+    "Latitude": 30.9000,
+    "Longitude": 28.9000,
+    "LocationName": "Tel el Aqqaqir",
+    "Context": "Operation Supercharge launched — armor pours through breach",
+    "Source": "Montgomery, Memoirs",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-11-04",
+    "Latitude": 30.8333,
+    "Longitude": 28.9500,
+    "LocationName": "El Alamein breakthrough",
+    "Context": "Axis line broken — Rommel orders general retreat",
+    "Source": "Montgomery, Memoirs",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-11-06",
+    "Latitude": 31.0500,
+    "Longitude": 28.5000,
+    "LocationName": "West of Alamein",
+    "Context": "Pursuit slowed by torrential rains — armor bogged down",
+    "Source": "Hamilton, Monty",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-11-08",
+    "Latitude": 31.3500,
+    "Longitude": 27.2000,
+    "LocationName": "Fuka",
+    "Context": "Eighth Army through Fuka, supply lines stretching",
+    "Source": "Hamilton, Monty",
+    "Confidence": "medium"
+  },
+  {
+    "Date": "1942-11-09",
+    "Latitude": 31.4667,
+    "Longitude": 25.8500,
+    "LocationName": "Mersa Matruh",
+    "Context": "Recaptures Mersa Matruh",
+    "Source": "Hamilton, Monty",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-11-12",
+    "Latitude": 31.5833,
+    "Longitude": 25.1333,
+    "LocationName": "Halfaya Pass / Sollum",
+    "Context": "Eighth Army crosses back into Libya in pursuit",
+    "Source": "Hamilton, Monty",
+    "Confidence": "medium"
+  },
+  {
+    "Date": "1942-11-15",
+    "Latitude": 32.0000,
+    "Longitude": 24.5000,
+    "LocationName": "Bardia / Capuzzo",
+    "Context": "Frontier fortresses retaken without resistance",
+    "Source": "Hamilton, Monty",
+    "Confidence": "medium"
+  },
+  {
+    "Date": "1942-11-20",
+    "Latitude": 32.0833,
+    "Longitude": 23.9333,
+    "LocationName": "Tobruk",
+    "Context": "Retakes Tobruk — supply lines now badly stretched",
+    "Source": "Montgomery, Memoirs",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-11-26",
+    "Latitude": 32.1167,
+    "Longitude": 20.0667,
+    "LocationName": "Benghazi",
+    "Context": "Enters Benghazi for the third and final time in the campaign",
+    "Source": "Montgomery, Memoirs",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-12-02",
+    "Latitude": 31.0000,
+    "Longitude": 19.5000,
+    "LocationName": "Agedabia",
+    "Context": "Closes on Rommel's El Agheila position",
+    "Source": "Hamilton, Monty",
+    "Confidence": "medium"
+  },
+  {
+    "Date": "1942-12-15",
+    "Latitude": 30.5456,
+    "Longitude": 18.7322,
+    "LocationName": "El Agheila",
+    "Context": "Pushes Rommel out of El Agheila with cautious frontal-and-flank attack",
+    "Source": "Montgomery, Memoirs",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-12-25",
+    "Latitude": 30.4000,
+    "Longitude": 17.5500,
+    "LocationName": "Wadi Tamet area",
+    "Context": "Christmas Day spent in pursuit; supply situation easing slightly",
+    "Source": "Hamilton, Monty",
+    "Confidence": "low"
+  },
+  {
+    "Date": "1943-01-15",
+    "Latitude": 31.0000,
+    "Longitude": 15.7500,
+    "LocationName": "Buerat",
+    "Context": "Outflanks Buerat position with desert-flank movement",
+    "Source": "Montgomery, Memoirs",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1943-01-19",
+    "Latitude": 31.7500,
+    "Longitude": 14.5000,
+    "LocationName": "Tarhuna",
+    "Context": "Final approach to Tripoli through inland route",
+    "Source": "Hamilton, Monty",
+    "Confidence": "medium"
+  },
+  {
+    "Date": "1943-01-23",
+    "Latitude": 32.8872,
+    "Longitude": 13.1913,
+    "LocationName": "Tripoli",
+    "Context": "Captures Tripoli — ends the Libyan campaign in 90-day pursuit",
+    "Source": "Montgomery, Memoirs",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1943-02-04",
+    "Latitude": 33.2700,
+    "Longitude": 11.1083,
+    "LocationName": "Ben Gardane",
+    "Context": "Eighth Army crosses into Tunisia",
+    "Source": "Hamilton, Monty",
+    "Confidence": "medium"
+  },
+  {
+    "Date": "1943-02-15",
+    "Latitude": 33.4900,
+    "Longitude": 10.8500,
+    "LocationName": "Medenine area",
+    "Context": "Closes on Mareth Line as Rommel attacks Americans at Kasserine",
+    "Source": "Hamilton, Monty",
+    "Confidence": "medium"
+  },
+  {
+    "Date": "1943-02-26",
+    "Latitude": 33.4900,
+    "Longitude": 10.8500,
+    "LocationName": "Medenine",
+    "Context": "Rushes anti-tank guns forward in anticipation of Rommel's attack",
+    "Source": "Montgomery, Memoirs",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1943-03-06",
+    "Latitude": 33.5000,
+    "Longitude": 10.0000,
+    "LocationName": "Medenine",
+    "Context": "Repulses Rommel's last attack in Africa — 50 German tanks destroyed",
+    "Source": "Montgomery, Memoirs",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1943-03-15",
+    "Latitude": 33.5500,
+    "Longitude": 10.4000,
+    "LocationName": "Eighth Army HQ",
+    "Context": "Final preparations for Operation Pugilist (Mareth attack)",
+    "Source": "Montgomery, Memoirs",
+    "Confidence": "medium"
+  },
+  {
+    "Date": "1943-03-20",
+    "Latitude": 33.6500,
+    "Longitude": 10.3500,
+    "LocationName": "Mareth Line",
+    "Context": "Launches frontal attack on Mareth defenses",
+    "Source": "Montgomery, Memoirs",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1943-03-23",
+    "Latitude": 33.7000,
+    "Longitude": 10.4000,
+    "LocationName": "Mareth front",
+    "Context": "Frontal attack stalls; switches main effort to inland 'left hook'",
+    "Source": "Montgomery, Memoirs",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1943-03-26",
+    "Latitude": 33.9500,
+    "Longitude": 9.7500,
+    "LocationName": "Tebaga Gap",
+    "Context": "New Zealand Corps and 1st Armoured break through Tebaga Gap",
+    "Source": "Montgomery, Memoirs",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1943-03-28",
+    "Latitude": 34.0000,
+    "Longitude": 10.1000,
+    "LocationName": "El Hamma",
+    "Context": "Mareth Line outflanked and broken — Axis withdraws to Wadi Akarit",
+    "Source": "Montgomery, Memoirs",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1943-03-30",
+    "Latitude": 33.9300,
+    "Longitude": 10.1000,
+    "LocationName": "Gabes",
+    "Context": "Captures Gabes, links coast and inland axes",
+    "Source": "Hamilton, Monty",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1943-04-06",
+    "Latitude": 34.4000,
+    "Longitude": 9.8500,
+    "LocationName": "Wadi Akarit",
+    "Context": "Breaks through Wadi Akarit defenses in night attack",
+    "Source": "Montgomery, Memoirs",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1943-04-10",
+    "Latitude": 34.7406,
+    "Longitude": 10.7603,
+    "LocationName": "Sfax",
+    "Context": "Captures Sfax, links up with US II Corps from west",
+    "Source": "Montgomery, Memoirs",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1943-04-12",
+    "Latitude": 35.2200,
+    "Longitude": 11.1000,
+    "LocationName": "Sousse",
+    "Context": "Continues advance up the Tunisian coast",
+    "Source": "Hamilton, Monty",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1943-04-19",
+    "Latitude": 35.6800,
+    "Longitude": 10.0800,
+    "LocationName": "Enfidaville line",
+    "Context": "First attacks on the Enfidaville mountain positions stall",
+    "Source": "Montgomery, Memoirs",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1943-04-30",
+    "Latitude": 35.6800,
+    "Longitude": 10.0800,
+    "LocationName": "Enfidaville",
+    "Context": "Transfers 1st Armoured and 7th Armoured to First Army for final push",
+    "Source": "Hamilton, Monty",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1943-05-06",
+    "Latitude": 36.5000,
+    "Longitude": 10.0000,
+    "LocationName": "Tunisia, north of Enfidaville",
+    "Context": "Watches First Army's Operation Strike begin the final breakthrough",
+    "Source": "Hamilton, Monty",
+    "Confidence": "medium"
+  },
+  {
+    "Date": "1943-05-12",
+    "Latitude": 36.6000,
+    "Longitude": 10.1000,
+    "LocationName": "Cape Bon area",
+    "Context": "Axis pocket collapsing; surrender imminent",
+    "Source": "Hamilton, Monty",
+    "Confidence": "medium"
+  },
+  {
+    "Date": "1943-05-13",
+    "Latitude": 36.8000,
+    "Longitude": 10.1800,
+    "LocationName": "Tunis area",
+    "Context": "Axis forces in Tunisia surrender — 250,000 prisoners, campaign ends",
+    "Source": "Montgomery, Memoirs",
+    "Confidence": "high"
+  }
+]

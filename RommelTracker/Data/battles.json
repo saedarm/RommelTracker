@@ -1,0 +1,112 @@
+[
+  {
+    "Name": "Siege of Tobruk",
+    "StartDate": "1941-04-10",
+    "EndDate": "1941-11-27",
+    "South": 31.95,
+    "West": 23.75,
+    "North": 32.20,
+    "East": 24.10,
+    "Summary": "Australian and British garrison holds out for 241 days against Axis siege"
+  },
+  {
+    "Name": "Operation Battleaxe",
+    "StartDate": "1941-06-15",
+    "EndDate": "1941-06-17",
+    "South": 31.45,
+    "West": 24.90,
+    "North": 31.70,
+    "East": 25.30,
+    "Summary": "British attempt to relieve Tobruk fails at Halfaya Pass and Hafid Ridge"
+  },
+  {
+    "Name": "Operation Crusader",
+    "StartDate": "1941-11-18",
+    "EndDate": "1941-12-30",
+    "South": 31.40,
+    "West": 23.50,
+    "North": 32.30,
+    "East": 25.50,
+    "Summary": "British Eighth Army offensive that relieves Tobruk and pushes Axis west"
+  },
+  {
+    "Name": "Battle of Gazala",
+    "StartDate": "1942-05-26",
+    "EndDate": "1942-06-21",
+    "South": 31.50,
+    "West": 21.50,
+    "North": 32.20,
+    "East": 23.90,
+    "Summary": "Rommel's southern flanking move and the Cauldron — culminates in fall of Tobruk"
+  },
+  {
+    "Name": "Fall of Tobruk",
+    "StartDate": "1942-06-20",
+    "EndDate": "1942-06-21",
+    "South": 31.95,
+    "West": 23.75,
+    "North": 32.20,
+    "East": 24.10,
+    "Summary": "Tobruk falls in 24 hours, 33,000 prisoners taken — Rommel made Field Marshal"
+  },
+  {
+    "Name": "First Battle of El Alamein",
+    "StartDate": "1942-07-01",
+    "EndDate": "1942-07-27",
+    "South": 30.55,
+    "West": 28.60,
+    "North": 31.10,
+    "East": 29.30,
+    "Summary": "Auchinleck halts Rommel's advance at the Alamein line"
+  },
+  {
+    "Name": "Battle of Alam el Halfa",
+    "StartDate": "1942-08-30",
+    "EndDate": "1942-09-05",
+    "South": 30.05,
+    "West": 28.70,
+    "North": 30.55,
+    "East": 29.30,
+    "Summary": "Montgomery's first battle — Rommel's last offensive blunted"
+  },
+  {
+    "Name": "Second Battle of El Alamein",
+    "StartDate": "1942-10-23",
+    "EndDate": "1942-11-11",
+    "South": 30.55,
+    "West": 28.60,
+    "North": 31.10,
+    "East": 29.30,
+    "Summary": "Decisive British victory, Axis forces broken and forced into long retreat"
+  },
+  {
+    "Name": "Battle of Kasserine Pass",
+    "StartDate": "1943-02-19",
+    "EndDate": "1943-02-25",
+    "South": 35.05,
+    "West": 8.40,
+    "North": 35.45,
+    "East": 9.10,
+    "Summary": "Rommel's attack on inexperienced US II Corps — first major US-German clash"
+  },
+  {
+    "Name": "Battle of Medenine",
+    "StartDate": "1943-03-06",
+    "EndDate": "1943-03-06",
+    "South": 33.30,
+    "West": 9.80,
+    "North": 33.70,
+    "East": 10.30,
+    "Summary": "Rommel's final battle in Africa — attack repulsed by prepared British defenses"
+  },
+  {
+    "Name": "Battle of the Mareth Line",
+    "StartDate": "1943-03-19",
+    "EndDate": "1943-03-31",
+    "South": 33.40,
+    "West": 9.70,
+    "North": 34.10,
+    "East": 10.50,
+    "Summary": "Eighth Army breaks the Mareth defenses with a left hook through the desert"
+  }
+]

@@ -1,0 +1,596 @@
+[
+  {
+    "Date": "1941-02-12",
+    "Latitude": 32.8872,
+    "Longitude": 13.1913,
+    "LocationName": "Tripoli",
+    "Context": "Arrives in North Africa to command newly formed Deutsches Afrikakorps",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1941-02-16",
+    "Latitude": 32.8872,
+    "Longitude": 13.1913,
+    "LocationName": "Tripoli",
+    "Context": "First DAK units (5th Light Division advance party) arrive in port",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1941-02-24",
+    "Latitude": 31.2089,
+    "Longitude": 16.5887,
+    "LocationName": "Sirte",
+    "Context": "Establishes forward HQ at Sirte, organizing first reconnaissance",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1941-03-24",
+    "Latitude": 30.5456,
+    "Longitude": 18.7322,
+    "LocationName": "El Agheila",
+    "Context": "Launches first offensive, captures El Agheila from British",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1941-03-31",
+    "Latitude": 30.4500,
+    "Longitude": 19.5833,
+    "LocationName": "Mersa Brega",
+    "Context": "Captures Mersa Brega defensive position",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1941-04-04",
+    "Latitude": 32.1167,
+    "Longitude": 20.0667,
+    "LocationName": "Benghazi",
+    "Context": "Recaptures Benghazi during rapid advance east",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1941-04-06",
+    "Latitude": 32.4500,
+    "Longitude": 20.9167,
+    "LocationName": "Msus",
+    "Context": "Pushes inland through Msus, splitting his forces for pursuit",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1941-04-08",
+    "Latitude": 32.1667,
+    "Longitude": 22.6500,
+    "LocationName": "Mechili",
+    "Context": "Captures Mechili — Generals Neame and O'Connor taken prisoner nearby",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1941-04-10",
+    "Latitude": 32.7600,
+    "Longitude": 22.6400,
+    "LocationName": "Derna",
+    "Context": "Captures Derna, advance continuing toward Tobruk",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1941-04-11",
+    "Latitude": 32.0833,
+    "Longitude": 23.9333,
+    "LocationName": "Tobruk outskirts",
+    "Context": "Begins first siege of Tobruk",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1941-04-14",
+    "Latitude": 32.0833,
+    "Longitude": 23.9333,
+    "LocationName": "Tobruk perimeter",
+    "Context": "First major assault on Tobruk fortress repulsed",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1941-04-30",
+    "Latitude": 32.0833,
+    "Longitude": 23.9333,
+    "LocationName": "Tobruk — Ras el Medauar",
+    "Context": "Second major attack on Tobruk, captures key high ground but fails to break through",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1941-05-15",
+    "Latitude": 31.6000,
+    "Longitude": 25.0500,
+    "LocationName": "Sollum sector",
+    "Context": "Repulses British Operation Brevity at the frontier",
+    "Source": "Afrika Korps KTB",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1941-06-15",
+    "Latitude": 31.5833,
+    "Longitude": 25.1333,
+    "LocationName": "Halfaya Pass area",
+    "Context": "Defeats British Operation Battleaxe with the famous 88mm guns",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1941-07-15",
+    "Latitude": 32.0833,
+    "Longitude": 23.9333,
+    "LocationName": "Tobruk siege lines",
+    "Context": "Stalemate at Tobruk continues through summer",
+    "Source": "Rommel Papers",
+    "Confidence": "medium"
+  },
+  {
+    "Date": "1941-09-15",
+    "Latitude": 32.0833,
+    "Longitude": 23.9333,
+    "LocationName": "Panzergruppe Afrika HQ near Tobruk",
+    "Context": "Promoted to command Panzergruppe Afrika; preparing for renewed assault",
+    "Source": "Rommel Papers",
+    "Confidence": "medium"
+  },
+  {
+    "Date": "1941-11-18",
+    "Latitude": 32.0833,
+    "Longitude": 23.9333,
+    "LocationName": "Tobruk sector",
+    "Context": "British launch Operation Crusader — Rommel slow to recognize main threat",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1941-11-23",
+    "Latitude": 31.8500,
+    "Longitude": 24.7000,
+    "LocationName": "Sidi Rezegh battlefield",
+    "Context": "Tank battle around Sidi Rezegh airfield reaches climax",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1941-11-24",
+    "Latitude": 31.5500,
+    "Longitude": 25.0000,
+    "LocationName": "The Dash to the Wire",
+    "Context": "Leads armored raid east toward Egyptian frontier — strategic gamble",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1941-11-26",
+    "Latitude": 31.5833,
+    "Longitude": 25.1333,
+    "LocationName": "Halfaya / Sollum",
+    "Context": "Dash to the Wire fails to break British rear, forced to turn back",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1941-11-29",
+    "Latitude": 31.8500,
+    "Longitude": 24.7000,
+    "LocationName": "Sidi Rezegh",
+    "Context": "Returns to Tobruk sector, finds situation badly deteriorated",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1941-12-07",
+    "Latitude": 31.7500,
+    "Longitude": 21.7500,
+    "LocationName": "Gazala line",
+    "Context": "Begins withdrawal from Cyrenaica under Crusader pressure",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1941-12-15",
+    "Latitude": 32.1167,
+    "Longitude": 20.0667,
+    "LocationName": "Benghazi",
+    "Context": "Continuing withdrawal westward through Benghazi",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1941-12-25",
+    "Latitude": 31.0000,
+    "Longitude": 19.5000,
+    "LocationName": "Agedabia area",
+    "Context": "Rear guard actions covering retreat to El Agheila",
+    "Source": "Rommel Papers",
+    "Confidence": "medium"
+  },
+  {
+    "Date": "1942-01-06",
+    "Latitude": 30.5456,
+    "Longitude": 18.7322,
+    "LocationName": "El Agheila",
+    "Context": "Completes withdrawal to El Agheila, regroups for counter-strike",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-01-21",
+    "Latitude": 30.5456,
+    "Longitude": 18.7322,
+    "LocationName": "El Agheila",
+    "Context": "Launches surprise second offensive — British caught unprepared",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-01-25",
+    "Latitude": 30.7500,
+    "Longitude": 20.2167,
+    "LocationName": "Antelat / Msus",
+    "Context": "Rapid advance through desert flank, scattering British armor",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-01-29",
+    "Latitude": 32.1167,
+    "Longitude": 20.0667,
+    "LocationName": "Benghazi",
+    "Context": "Recaptures Benghazi for the second time",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-02-04",
+    "Latitude": 31.7500,
+    "Longitude": 21.7500,
+    "LocationName": "Gazala line",
+    "Context": "Halts at Gazala line, begins three-month buildup for main attack",
+    "Source": "Rommel Papers",
+    "Confidence": "medium"
+  },
+  {
+    "Date": "1942-03-15",
+    "Latitude": 31.7500,
+    "Longitude": 21.7500,
+    "LocationName": "Panzerarmee HQ near Gazala",
+    "Context": "Command renamed Panzerarmee Afrika; planning Gazala offensive",
+    "Source": "Rommel Papers",
+    "Confidence": "medium"
+  },
+  {
+    "Date": "1942-04-30",
+    "Latitude": 31.7500,
+    "Longitude": 21.7500,
+    "LocationName": "Gazala front",
+    "Context": "Final preparations for Operation Theseus (Gazala attack)",
+    "Source": "Rommel Papers",
+    "Confidence": "medium"
+  },
+  {
+    "Date": "1942-05-26",
+    "Latitude": 31.7500,
+    "Longitude": 21.7500,
+    "LocationName": "Gazala",
+    "Context": "Launches Battle of Gazala with southern flanking move around Bir Hakeim",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-05-30",
+    "Latitude": 31.7000,
+    "Longitude": 22.6000,
+    "LocationName": "The Cauldron",
+    "Context": "Trapped between British boxes — fights from defensive 'Cauldron' position",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-06-05",
+    "Latitude": 31.7000,
+    "Longitude": 22.6000,
+    "LocationName": "The Cauldron",
+    "Context": "Defeats British counter-attacks, regains initiative",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-06-11",
+    "Latitude": 31.6000,
+    "Longitude": 22.4500,
+    "LocationName": "Bir Hakeim area",
+    "Context": "Free French garrison at Bir Hakeim finally falls after epic defense",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-06-13",
+    "Latitude": 31.8000,
+    "Longitude": 23.0000,
+    "LocationName": "Knightsbridge",
+    "Context": "'Black Saturday' — destroys British armor at Knightsbridge",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-06-17",
+    "Latitude": 32.0500,
+    "Longitude": 23.5000,
+    "LocationName": "Acroma / west of Tobruk",
+    "Context": "Closing on Tobruk after British retreat from Gazala",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-06-21",
+    "Latitude": 32.0833,
+    "Longitude": 23.9333,
+    "LocationName": "Tobruk",
+    "Context": "Captures Tobruk in 24 hours — promoted to Field Marshal by Hitler",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-06-24",
+    "Latitude": 31.5833,
+    "Longitude": 25.1333,
+    "LocationName": "Sidi Barrani",
+    "Context": "Crosses Egyptian frontier in pursuit, ignoring orders to halt",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-06-28",
+    "Latitude": 31.4667,
+    "Longitude": 25.8500,
+    "LocationName": "Mersa Matruh",
+    "Context": "Captures Mersa Matruh after running fight",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-06-30",
+    "Latitude": 30.8333,
+    "Longitude": 28.9500,
+    "LocationName": "El Alamein",
+    "Context": "Reaches El Alamein line, deepest advance into Egypt",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-07-02",
+    "Latitude": 30.8333,
+    "Longitude": 28.9500,
+    "LocationName": "First Battle of El Alamein",
+    "Context": "Attack halted by Auchinleck — first check on Rommel's advance",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-07-15",
+    "Latitude": 30.8333,
+    "Longitude": 28.9500,
+    "LocationName": "Alamein front",
+    "Context": "Repeated attacks fail; both sides exhausted in attritional fighting",
+    "Source": "Rommel Papers",
+    "Confidence": "medium"
+  },
+  {
+    "Date": "1942-07-27",
+    "Latitude": 30.8333,
+    "Longitude": 28.9500,
+    "LocationName": "Alamein front",
+    "Context": "First Battle of Alamein ends in stalemate; Rommel goes on defensive",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-08-15",
+    "Latitude": 30.8333,
+    "Longitude": 28.9500,
+    "LocationName": "Panzerarmee HQ near Alamein",
+    "Context": "Sick with jaundice and exhaustion; planning final offensive",
+    "Source": "Rommel Papers",
+    "Confidence": "medium"
+  },
+  {
+    "Date": "1942-08-31",
+    "Latitude": 30.2167,
+    "Longitude": 28.9500,
+    "LocationName": "Alam el Halfa",
+    "Context": "Last offensive attempt — defeated by Montgomery's prepared defenses",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-09-05",
+    "Latitude": 30.8333,
+    "Longitude": 28.9500,
+    "LocationName": "Alamein line",
+    "Context": "Withdraws after Alam Halfa failure; Panzerarmee never recovers initiative",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-09-23",
+    "Latitude": 30.8333,
+    "Longitude": 28.9500,
+    "LocationName": "Departs for Germany",
+    "Context": "Goes home on extended sick leave — Stumme takes temporary command",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-10-25",
+    "Latitude": 30.8333,
+    "Longitude": 28.9500,
+    "LocationName": "Alamein front",
+    "Context": "Returns to Africa after Stumme's death; finds situation already critical",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-11-02",
+    "Latitude": 30.8333,
+    "Longitude": 28.9500,
+    "LocationName": "Tel el Aqqaqir",
+    "Context": "Operation Supercharge — Montgomery breaks through",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-11-04",
+    "Latitude": 30.8333,
+    "Longitude": 28.9500,
+    "LocationName": "El Alamein",
+    "Context": "Orders general retreat in defiance of Hitler's 'stand fast' order",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-11-07",
+    "Latitude": 31.3500,
+    "Longitude": 27.2000,
+    "LocationName": "Fuka",
+    "Context": "Rear guard actions during withdrawal; rain saves remnants from encirclement",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-11-11",
+    "Latitude": 31.5833,
+    "Longitude": 25.1333,
+    "LocationName": "Sollum / Halfaya",
+    "Context": "Crosses back into Libya, abandoning all of Egypt",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-11-15",
+    "Latitude": 32.0833,
+    "Longitude": 23.9333,
+    "LocationName": "Tobruk",
+    "Context": "Passes through Tobruk going west — does not attempt to hold",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-11-20",
+    "Latitude": 32.1167,
+    "Longitude": 20.0667,
+    "LocationName": "Benghazi",
+    "Context": "Passes through Benghazi during long retreat",
+    "Source": "Rommel Papers",
+    "Confidence": "medium"
+  },
+  {
+    "Date": "1942-12-02",
+    "Latitude": 31.0000,
+    "Longitude": 19.5000,
+    "LocationName": "Agedabia",
+    "Context": "Briefly halts at Agedabia before continuing west",
+    "Source": "Rommel Papers",
+    "Confidence": "medium"
+  },
+  {
+    "Date": "1942-12-13",
+    "Latitude": 30.5456,
+    "Longitude": 18.7322,
+    "LocationName": "El Agheila",
+    "Context": "Withdraws from El Agheila position under Eighth Army pressure",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1942-12-25",
+    "Latitude": 30.4000,
+    "Longitude": 17.5500,
+    "LocationName": "Wadi Tamet area",
+    "Context": "Spends Christmas in retreat through central Libya",
+    "Source": "Rommel Papers",
+    "Confidence": "low"
+  },
+  {
+    "Date": "1943-01-15",
+    "Latitude": 31.0000,
+    "Longitude": 15.7500,
+    "LocationName": "Buerat line",
+    "Context": "Eighth Army flanks the Buerat position; resumes withdrawal",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1943-01-23",
+    "Latitude": 32.8872,
+    "Longitude": 13.1913,
+    "LocationName": "Tripoli",
+    "Context": "Abandons Tripoli to British without major battle",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1943-02-04",
+    "Latitude": 33.4000,
+    "Longitude": 11.0000,
+    "LocationName": "Tunisian frontier",
+    "Context": "Crosses into Tunisia; Panzerarmee renamed Italian First Army under Messe",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1943-02-14",
+    "Latitude": 34.7406,
+    "Longitude": 10.7603,
+    "LocationName": "Mareth Line, Tunisia",
+    "Context": "Occupies Mareth Line defensive positions, plans US II Corps attack",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1943-02-19",
+    "Latitude": 35.2167,
+    "Longitude": 8.7167,
+    "LocationName": "Kasserine Pass",
+    "Context": "Launches attack on US II Corps at Kasserine — first major US-German clash",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1943-02-22",
+    "Latitude": 35.4500,
+    "Longitude": 8.8000,
+    "LocationName": "Thala / Sbiba",
+    "Context": "Kasserine attack stalls against stiffening Allied resistance",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1943-03-06",
+    "Latitude": 33.5000,
+    "Longitude": 10.0000,
+    "LocationName": "Medenine",
+    "Context": "Last battle in Africa — attack on Montgomery repulsed by prepared defenses",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  },
+  {
+    "Date": "1943-03-09",
+    "Latitude": 33.8869,
+    "Longitude": 10.0982,
+    "LocationName": "Sfax airfield",
+    "Context": "Final departure from Africa due to illness — never returns",
+    "Source": "Rommel Papers",
+    "Confidence": "high"
+  }
+]
